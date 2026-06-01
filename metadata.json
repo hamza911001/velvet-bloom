@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Bloom",
+  "description": "An interactive, elegant scroll-animated landing page showcasing Velvet Bloom, a luxury unisex fragrance inspired by Tuscan Leather, with direct quick-contact options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
